@@ -1,0 +1,20 @@
+Algoritmo
+El algoritmo sigue estos pasos generales:
+1.	Inicio del programa.
+2.	Definir estructura: Crear un molde llamado Estudiante que contenga nombre, edad, carrera y promedio.
+3.	Ciclo Principal (Menú):
+o	Mostrar opciones al usuario (Agregar, Mostrar, Salir).
+o	Capturar la opción seleccionada.
+4.	Si la opción es 1 (Agregar Estudiante):
+o	Pedir nombre y validar que solo contenga letras.
+o	Pedir edad y validar que sea un número entre 15 y 100.
+o	Pedir carrera y validar que no esté vacío.
+o	Pedir promedio y validar que sea un decimal entre 0 y 10.
+o	Abrir el archivo "estudiantes.txt" en modo "adjuntar" (append) y escribir los datos separados por comas.
+5.	Si la opción es 2 (Mostrar Estudiantes):
+o	Abrir el archivo en modo lectura.
+o	Leer línea por línea.
+o	Separar (parsear) los datos usando las comas como referencia.
+o	Imprimir los datos formateados en pantalla.
+6.	Si la opción es 3 (Salir): Terminar el ciclo y cerrar el programa.
+7.	Si es otra opción: Mostrar error y volver al menú.
